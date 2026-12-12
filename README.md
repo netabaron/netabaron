@@ -28,7 +28,7 @@ I integrate AI-assisted development tools into my engineering workflow, combinin
 
 ### Featured Project
 
-#### SlotWise — Your semester. Your way.
+#### SlotWise - Your semester. Your way.
 
 A live full-stack academic scheduling and optimization platform designed to simplify semester planning for Braude College students.
 
